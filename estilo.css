@@ -9,6 +9,9 @@ h1{
     font-family: Georgia, 'Times New Roman', Times, serif;
 }
 
+img {
+    width: 450px;
+}
 #divGeneral {
   justify-items: center;
   flex-direction: column;
